@@ -1,0 +1,128 @@
+/* Custom Styles for Admin Template */
+/* Font Definitions */
+
+/* San Francisco Mono - Monospace for code elements */
+@font-face {
+    font-family: 'San Francisco Mono';
+    src: url('../fonts/sf-mono/SF-Mono-Regular.woff2') format('woff2'),
+         url('../fonts/sf-mono/SF-Mono-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'San Francisco Mono';
+    src: url('../fonts/sf-mono/SF-Mono-Bold.woff2') format('woff2'),
+         url('../fonts/sf-mono/SF-Mono-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Davigo Pro - Main UI font */
+@font-face {
+    font-family: 'Davigo Pro';
+    src: url('../fonts/davigo-pro/DavigoPro-Regular.woff2') format('woff2'),
+         url('../fonts/davigo-pro/DavigoPro-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Davigo Pro';
+    src: url('../fonts/davigo-pro/DavigoPro-Bold.woff2') format('woff2'),
+         url('../fonts/davigo-pro/DavigoPro-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Base Styles */
+body {
+    font-family: 'Davigo Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f9fc !important;
+}
+
+/* Override Bootstrap variables for professional theme */
+.btn-primary {
+    background-color: #4e73df;
+    border-color: #4e73df;
+    font-family: 'Davigo Pro', sans-serif;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.35rem;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #2e59d9;
+    border-color: #2e59d9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.form-control {
+    font-family: 'Davigo Pro', sans-serif;
+    border-radius: 0.35rem;
+    border: 1px solid #d1d3e2;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+.custom-control-label {
+    font-family: 'Davigo Pro', sans-serif;
+    font-weight: 500;
+    color: #5a5c69;
+}
+
+.text-gray-900 {
+    color: #2a2f45 !important;
+    font-family: 'Davigo Pro', sans-serif;
+    font-weight: 600;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Davigo Pro', sans-serif;
+    font-weight: 700;
+    color: #2a2f45;
+}
+
+/* Monospace elements */
+code, kbd, pre, samp {
+    font-family: 'San Francisco Mono', 'Source Code Pro', Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Card and layout adjustments */
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+    border: none;
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+    .card {
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .card-body {
+        padding: 1.5rem;
+    }
+}
